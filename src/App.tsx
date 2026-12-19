@@ -3,6 +3,7 @@ import { motion, MotionConfig, useScroll, useSpring } from 'framer-motion';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
@@ -125,6 +126,7 @@ export default function App() {
         </main>
 
         <Footer onNavigate={navigateSmooth} />
+        <SpeedInsights />
       </div>
     </MotionConfig>
   );
